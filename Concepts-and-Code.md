@@ -47,6 +47,12 @@ loop:
 This states counts the number of objects present. The Most important part of this state is again the image call back, where the number of red and green objects is determined by first masking the relevant HSV values, then using `cv2.findContours()` to return the contours of each shape. Then we use  `measure.regionprops()` to find number of blobs
 
 ## Read Shape
+This state determines what shape the robot robot is looking at. The general algorithm is to mask out the green values of the image, then use the following lines of code to find the contours:
+```python
+ret, thresh = cv2.threshold(mask, 127, 255, 0)
+m2, cnts, hierarchy = cv2.findContours(thresh,cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+```
+We then use our shape detector class to can the contours and return the shape (if any) it sees.
 
 ## Shape detector
 Lastly, it's worth mentioning the helper class shape detector, we when given a contour, determines what shape it is through the openCV functions
