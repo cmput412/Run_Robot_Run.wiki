@@ -34,6 +34,10 @@ pip install scikit-image
 ```
 
 ```
+sudo apt-get-install ros-kinetic-smach
+```
+
+```
 pip3 install numpy
 ```
 
@@ -45,5 +49,6 @@ Lastly, you'll need to clone and this directory.
 git clone https://github.com/cmput412/Run_Robot_Run.git
 ```
 
+It's very useful to get familiar with smach, as this system uses it extensively. A tutorial can be found at:  
 
-
+http://wiki.ros.org/smach/Tutorials
