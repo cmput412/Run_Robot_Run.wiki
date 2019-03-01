@@ -42,3 +42,15 @@ loop:
   wait(dt)
   goto loop
 ```
+
+## Scan Object
+This states counts the number of objects present. The Most important part of this state is again the image call back, where the number of red and green objects is determined by first masking the relevant HSV values, then using `cv2.findContours()` to return the contours of each shape. Then we use  `measure.regionprops()` to find number of blobs
+
+## Read Shape
+
+## Shape detector
+Lastly, it's worth mentioning the helper class shape detector, we when given a contour, determines what shape it is through the openCV functions
+```python
+peri = cv2.arcLength(c, True)
+approx = cv2.approxPolyDP(c, .04 * peri, True)
+``` 
