@@ -30,7 +30,8 @@ There are three different sub-locations at location 3. Each has a red shape prin
 
 If the shape matches the previous green shape, a beep is sounded. If not, the robot will continue it's search
 
-More detail on the inner workings of our system is given in:
+More detail on the inner workings of our system here:
+https://github.com/cmput412/Run_Robot_Run/wiki/Concepts-and-Code 
 
 
 
